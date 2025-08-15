@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cipher Drop - Share files directly from your device</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Oops</h1>
+    <p>You need to enable JavaScript to use Cipher Drop.</p>
+  </header>
+  <main>
+    <div id="drop-area">
+      <p>Click to browse or drag files here to start sharing</p>
+      <div id="share-row" style="display:none">
+        <input id="share-link" type="text" readonly>
+        <button id="copy-btn">Copy</button>
+        <button id="wa-btn">WhatsApp</button>
+        <button id="mail-btn">Gmail</button>
+        <button id="native-share" style="display:none">Share…</button>
+      </div>
+      <div id="progress" style="display:none">
+        <div><strong id="progress-label">Preparing…</strong></div>
+        <progress id="progress-bar" value="0" max="100"></progress>
+        <span id="progress-text"></span>
+      </div>
+    </div>
+    <h1>Share files directly from your device to anywhere</h1>
+    <p>Send files of any size directly from your device without ever storing anything online.</p>
+    <ul>
+      <li>No file size limit</li>
+      <li>Peer-to-peer</li>
+      <li>Blazingly fast</li>
+      <li>End-to-end encrypted</li>
+    </ul>
+    <section>
+      <h2>What is Cipher Drop?</h2>
+      <!-- Mirror the description sections exactly, replacing "ToffeeShare" with "Cipher Drop" -->
+      <p>We are a free and independent peer-to-peer (P2P) file sharing service that prioritizes your privacy and keeps your data safe. We store nothing online: simply close your browser to stop sending.</p>
+      <!-- Add icons/emojis as in original: ☁️, 📏, 🔒, 🌳, 📊, 💬 -->
+      <div>
+        <h3>Files are shared straight from your device</h3>
+        <p>When you close the browser tab your files are no longer accessible, minimising the risk of anyone getting unwanted access.</p>
+        <p>Cipher Drop uses the peer-to-peer technology WebRTC to find the shortest path, meaning sometimes your data doesn't even have to leave the building!</p>
+      </div>
+      <!-- Repeat for all sections: No more file size limits, Only the receiver can access, Low environmental impact, We keep on growing, Do you still have questions? -->
+      <div>
+        <h3>Do you still have questions?</h3>
+        <p>Check out our frequently asked questions. You can also contact us for any questions you might have about Cipher Drop or privacy. Or buy us a coffee ☕!</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

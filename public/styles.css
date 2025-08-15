@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 20px; background: #f9f9f9; }
+header { color: red; display: none; } /* Shown if JS disabled */
+#drop-area { border: 2px dashed #ccc; padding: 50px; cursor: pointer; }
+#share-row { gap: 8px; margin-top: 12px; }
+#share-row input { width: 60%; padding: 8px; }
+#share-row button { padding: 8px 12px; }
+#progress { margin-top: 16px; }
+#progress progress { width: 60%; height: 16px; }
+h1, h2, h3 { color: #333; }
+ul { list-style: none; padding: 0; }
+li { display: inline; margin: 0 10px; background: #e0f7fa; padding: 5px 10px; border-radius: 5px; }
+section div { margin: 20px 0; }
